@@ -1,0 +1,6 @@
+{ "name": "classmate-nucleo", "version": "1.0.1", "private": true, "type": "module",
+  "scripts": { "test": "node --experimental-strip-types --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "cobertura": "node --experimental-strip-types --experimental-test-coverage --test test/*.test.ts",
+    "demo": "node --experimental-strip-types src/demo.ts" },
+  "devDependencies": { "typescript": "5.6.3", "@types/node": "22.7.4" } }
